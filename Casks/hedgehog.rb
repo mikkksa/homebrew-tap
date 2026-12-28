@@ -1,6 +1,6 @@
 cask "hedgehog" do
-  version "0.3.135"
-  sha256 "74be08cd969a7cb22529f4252f18dc1106e75af4b25be391d83d8f36d196f134"
+  version "0.3.136"
+  sha256 "42c5f1c1122e97c7c4e7dd5741e9a9bf6317b568a5226fb3d45592f5d92c2230"
 
   url "https://askhedgehog.com/downloads/Hedgehog-Desktop-#{version}.dmg"
   name "Hedgehog"
