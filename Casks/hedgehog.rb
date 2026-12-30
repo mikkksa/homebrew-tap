@@ -3,6 +3,7 @@ cask "hedgehog" do
   sha256 "c2b43c251207a9511f9b968c565054e8b2ec9c04e11ba2807a4978cc51de0750"
 
   url "https://askhedgehog.com/downloads/Hedgehog-Desktop-#{version}.dmg"
+  name "Ask Hedgehog"
   name "Hedgehog"
   desc "AI agent with project memory, its own browser and local models"
   homepage "https://askhedgehog.com/"
